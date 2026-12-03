@@ -1,0 +1,6 @@
+{
+  "name": "SmartFM — مدير الملفات الذكي",
+  "description": "مدير ملفات خفيف لأندرويد (Kotlin & Jetpack Compose) بفرز ذكي متعدد الشروط، معاينة إلزامية، وسجل تراجع JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
